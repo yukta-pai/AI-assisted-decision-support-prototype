@@ -80,6 +80,12 @@ h1, h2, h3 { font-family: 'IBM Plex Mono', monospace !important; color: #E8E9EE 
     margin-right: 8px;
 }
 div[data-testid="stHorizontalBlock"] { gap: 1rem; }
+/* Calendar date numbers */
+table[role="grid"] div[role="button"] {
+    color: #000000 !important;
+    -webkit-text-fill-color: #000000 !important;
+    opacity: 1 !important;
+}
 </style>
 """, unsafe_allow_html=True)
 
