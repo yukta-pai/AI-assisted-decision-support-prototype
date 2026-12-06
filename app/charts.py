@@ -44,7 +44,8 @@ LAYOUT_BASE = dict(
 
 
 def _apply_layout(fig, **kwargs):
-    fig.update_layout(**LAYOUT_BASE, **kwargs)
+    layout = {**LAYOUT_BASE, **kwargs}
+    fig.update_layout(**layout)
     return fig
 
 
